@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "ChessEngine": {
+      "commandName": "Project",
+      "commandLineArgs": ""
+    }
+  }
+}
